@@ -1,0 +1,9 @@
+[project]
+name = "agent-playground-backend"
+version = "1.0.0"
+description = "Backend for Agent Playground"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
